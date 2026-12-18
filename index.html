@@ -2,19 +2,177 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio - Nathan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nathan Chhean | BTS SIO</title>
     <style>
-        body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; line-height: 1.6; }
-        h1 { color: #24292e; }
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0284c7;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border-bottom: 1px solid #334155;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        header p { color: var(--text-muted); max-width: 600px; margin: 0 auto 25px; font-size: 1.1rem; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #0f172a;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover { background-color: var(--accent-hover); color: white; }
+        main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        section { margin-bottom: 50px; }
+        h2 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent);
+            padding-left: 12px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 24px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+        .card h3 { color: var(--accent); margin-bottom: 10px; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tag {
+            background: #0f172a;
+            color: var(--text-main);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            border: 1px solid #334155;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-muted);
+            border-top: 1px solid #334155;
+            font-size: 0.9rem;
+        }
     </style>
 </head>
 <body>
-    <h1>Bonjour, je suis Nathan Chhean, élève de BTS SIO à l'école Iris</h1>
-    <p>Bienvenue sur mon portfolio hébergé sur GitHub Pages.</p>
-    <h2>Mes projets</h2>
-    <ul>
-        <li>Projet 1 : Description à venir...</li>
-        <li>Projet 2 : Description à venir...</li>
-    </ul>
+
+    <header>
+        <span class="badge">BTS SIO • École Iris</span>
+        <h1>Nathan Chhean</h1>
+        <p>Étudiant en informatique passionné par le développement, les réseaux et la création de solutions numériques.</p>
+        <a href="#projets" class="btn">Voir mes projets</a>
+    </header>
+
+    <main>
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <div class="card">
+                <p>Actuellement en formation <strong>BTS Services Informatiques aux Organisations (SIO)</strong> à l'école Iris, je développe mes compétences techniques à travers des travaux pratiques, des projets en équipe et une veille technologique régulière.</p>
+            </div>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences techniques</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Développement Web</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Programmation & Base de données</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL / MySQL</span>
+                        <span class="tag">Git & GitHub</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Systèmes & Réseaux</h3>
+                    <div class="tags">
+                        <span class="tag">Linux</span>
+                        <span class="tag">Windows Server</span>
+                        <span class="tag">Virtualisation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h2>Mes Projets</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Portfolio Personnel</h3>
+                    <p>Création et hébergement de mon site vitrine en HTML/CSS via GitHub Pages pour présenter mon parcours en BTS SIO.</p>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">GitHub</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Projet Scolaire / AP</h3>
+                    <p>Description de ton futur atelier professionnel ou projet réalisé en cours à l'école Iris.</p>
+                    <div class="tags">
+                        <span class="tag">À compléter</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="card">
+                <p>Retrouvez mon code sur GitHub : <strong>https://github.com</strong></p>
+                <p>Email : <strong>ton.email@exemple.com</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Nathan Chhean - Portfolio BTS SIO
+    </footer>
+
 </body>
 </html>
+
