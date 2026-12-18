@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Nathan</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #24292e; }
+    </style>
+</head>
+<body>
+    <h1>Bonjour, je suis Nathan !</h1>
+    <p>Bienvenue sur mon portfolio hébergé sur GitHub Pages.</p>
+    <h2>Mes projets</h2>
+    <ul>
+        <li>Projet 1 : Description à venir...</li>
+        <li>Projet 2 : Description à venir...</li>
+    </ul>
+</body>
+</html>
